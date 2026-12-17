@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    image: your-dockerhub-username/week3-webapp:1.0
+    ports:
+      - "3000:3000"
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
